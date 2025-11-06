@@ -1,0 +1,263 @@
+/* style.css */
+
+/* ======== VARIÁVEIS ======== */
+:root {
+  --verde-oliva: #556b2f;
+  --dourado: #c5a300;
+  --branco: #fdfdfb;
+  --cinza: #f2f2f2;
+  --preto: #222;
+  --fonte: "Playfair Display", serif;
+  --primaria: #556b2f;   /* para blocos de contato e botões */
+  --secundaria: #c5a300; /* cor de destaque */
+  --fundo: #fdfdfb;      /* fundo do bloco de contato */
+}
+
+/* ======== BODY ======== */
+body {
+  font-family: var(--fonte);
+  margin: 0;
+  background-color: var(--branco);
+  color: var(--preto);
+}
+
+/* ======== HEADER ======== */
+header {
+  background: linear-gradient(90deg, var(--verde-oliva), #6b8e23);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--dourado);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin: 0.5rem 0;
+}
+
+header p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* ======== MENU ABAIXO DO HEADER ======== */
+nav {
+  background: var(--verde-oliva);
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding: 1.5rem 3rem;
+  flex-wrap: wrap;
+  border-top: 4px solid var(--dourado);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+  font-family: var(--fonte);
+  font-weight: 700;
+}
+
+nav a {
+  color: var(--dourado);
+  text-decoration: none;
+  font-size: 1.4rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: var(--dourado);
+  color: var(--verde-oliva);
+  transform: scale(1.08);
+}
+
+/* ======== SEÇÕES ======== */
+section {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 1rem 2rem;
+  background: var(--cinza);
+  border-left: 6px solid var(--dourado);
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: var(--verde-oliva);
+  margin-top: 0;
+}
+
+.btn-ebook, .btn-whatsapp, button {
+  background: var(--verde-oliva);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.btn-ebook:hover, .btn-whatsapp:hover, button:hover {
+  background: var(--dourado);
+  color: var(--preto);
+}
+
+/* ======== CRÉDITO ABAIXO DA INTRO ======== */
+.intro .credito {
+  font-size: 0.9rem;
+  color: var(--preto);
+  text-align: center;
+  margin-top: 1rem;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+/* ======== BLOCO DE CONTATO ======== */
+.contato {
+  max-width: 700px;
+  margin: 3rem auto;
+  text-align: center;
+}
+
+.contato h2 {
+  color: var(--primaria);
+  margin-bottom: 1.5rem;
+}
+
+.bloco-contato {
+  background: var(--fundo);
+  border: 4px solid var(--secundaria);
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.form-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-contato input {
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--primaria);
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-contato input:focus {
+  border-color: var(--secundaria);
+  box-shadow: 0 0 5px var(--secundaria);
+}
+
+.form-contato button {
+  background: var(--primaria);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  width: 40%;
+  align-self: center;
+}
+
+.form-contato button:hover {
+  background: var(--secundaria);
+  color: var(--primaria);
+  transform: scale(1.05);
+}
+
+/* ======== FOOTER ======== */
+footer {
+  background: var(--verde-oliva);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+footer .social {
+  margin-bottom: 0.5rem;
+}
+
+footer .social a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 0.5rem;
+  transition: color 0.3s;
+}
+
+footer .social a:hover {
+  color: var(--dourado);
+}
+
+/* ======== BOTÃO FIXO WHATSAPP ======== */
+.whatsapp-fixo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+  text-decoration: none;
+  z-index: 1000;
+}
+
+.whatsapp-fixo img {
+  width: 35px;
+  height: 35px;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+  }
+
+  nav a {
+    font-size: 1.2rem;
+    padding: 0.6rem 1.2rem;
+  }
+
+  section {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .form-contato button {
+    width: 100%;
+  }
+}

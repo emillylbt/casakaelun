@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Kaelun — Biomedicina Homeopática</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fonte elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ======== CABEÇALHO ======== -->
+  <header id="inicio">
+    <img src="img/imagem2.jpg" alt="Foto da Biomédica">
+    <h1>Casa Kaelun — Cuidado Integrativo</h1>
+    <p>Cuidando da sua saúde de forma natural e personalizada 🌿</p>
+  </header>
+
+  <!-- ======== MENU RESPONSIVO ======== -->
+  <nav class="navbar">
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#ebook">E-book</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ======== INTRODUÇÃO ======== -->
+  <section class="intro">
+    <h2>Sobre a Casa Kaelun</h2>
+    <p>
+      A Casa Kaelun oferece atendimento personalizado em biomedicina homeopática, cuidando da sua saúde de forma natural e equilibrada.
+    </p>
+    <p class="credito">Criado por Fernanda Lobato Rodrigues</p>
+  </section>
+
+  <!-- ======== EBOOK ======== -->
+  <section id="ebook" class="ebook">
+    <h2>E-book Exclusivo</h2>
+    <a href="https://pay.kirvano.com/181e29f6-7920-46b0-851f-8c11723e0ee9" target="_blank" class="btn-ebook">
+      Adquira seu E-book
+    </a>
+  </section>
+
+  <!-- ======== FORMULÁRIO DE CONTATO ======== -->
+  <section id="contato" class="contato">
+    <h2>Fale Conosco</h2>
+    <div class="bloco-contato">
+      <form action="#" method="post" class="form-contato">
+        <input type="text" name="nome" placeholder="Nome" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        <input type="tel" name="telefone" placeholder="Telefone" required>
+        <input type="text" name="assunto" placeholder="Assunto" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer>
+    <div class="social">
+      <a href="https://wa.me/5511916719327" target="_blank" class="social-btn whatsapp">WhatsApp</a>
+      <a href="https://instagram.com/casakaelun" target="_blank" class="social-btn instagram">Instagram</a>
+    </div>
+    <p>© 2025 Casa Kaelun — Biomedicina Homeopática. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- ======== BOTÃO FIXO WHATSAPP ======== -->
+  <a href="https://wa.me/5511916719327" target="_blank" class="whatsapp-fixo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <!-- ======== SCRIPT PARA MENU ======== -->
+  <script>
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navLinks = document.querySelector('.nav-links');
+
+    mobileMenu.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      mobileMenu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
+
+
+
